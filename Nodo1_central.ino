@@ -8,11 +8,11 @@
 #include "index.h"
 
 // --- CONFIGURACIÓN DE RED Y TELEGRAM ---
-const char* ssid = "S24 Ultra de Tacbas";
-const char* password = "mesi1234";
+const char* ssid = "wifi";
+const char* password = "contra4";
 
-#define BOT_TOKEN "9128303075:AAFr2Hi9-LPy99pzCjNhTSb5X6GT3-seITU"
-#define CHAT_ID "9217154197"
+#define BOT_TOKEN "token"
+#define CHAT_ID "id"
 
 WiFiClientSecure secured_client;
 UniversalTelegramBot bot(BOT_TOKEN, secured_client);
